@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-02T11:27:15.388813+00:00",
+  "started_at": "2026-12-03T15:24:14.270970+00:00",
   "data_uri": "data",
   "seasons": {
     "2026-27": {
       "source": "basketball-reference.com",
-      "games": 303,
+      "games": 322,
       "rejected": [],
       "neutral_site": 0
     }
   },
-  "finished_at": "2026-12-02T11:31:10.038890+00:00",
-  "total_team_games": 31944
+  "finished_at": "2026-12-03T15:28:06.478492+00:00",
+  "total_team_games": 31982
 }
